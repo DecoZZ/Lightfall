@@ -6,6 +6,16 @@ const openingLines=[
  '穿过土星阴影的时刻，早就停用的民用频道里，我幻听到一声轻轻的咳嗽。',
  chapters[0][3]
 ]
+function seriesCover(){
+ curtain.classList.add('intro')
+ curtain.innerHTML=`<div class="take cut0" aria-hidden="true"><img class="saturn" src="Solstice.png"><img class="lone" src="Kite.png"></div>
+ <section class="caption seriesCover"><b>【教育游戏】　系列 01</b>
+ <h2>新世界的草履虫<span>相对论篇</span></h2>
+ <p>接触理论前，尝试先体验理论。</p>
+ <button id="begin">进入序幕　→</button></section>`
+ curtain.showModal()
+ curtain.onclick=()=>openingShot(0)
+}
 function openingShot(i){
  const end=i===openingLines.length-1
  const convoy=Array.from({length:14},(_,j)=>`<img src="Drifter.png" style="left:${16+j*6}%;top:${48+Math.sin(j*3.7)*5-j*.85}%;width:${3+(j%5)*1.5}%">`).join('')

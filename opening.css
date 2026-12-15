@@ -46,3 +46,7 @@
 @keyframes signal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
 @media(max-width:720px){#curtain .caption{width:84%;bottom:14%}#curtain .caption.voice{display:block}#curtain .voice #begin{padding:4px 0}.unknown{left:12%;top:30%;width:82%}.take:after{background:linear-gradient(0deg,#02050afd 7%,#02050ade 38%,transparent 70%)}}
 @media(prefers-reduced-motion:reduce){.take,.take *{animation:none!important}.leaf{transition:none}}
+#curtain .seriesCover h2{font-size:min(5vw,8vh);margin:.4em 0;line-height:1.35}
+#curtain .seriesCover h2 span{display:block;font-size:.48em;letter-spacing:.3em;margin-top:.5em;color:#c5d8df}
+#curtain .seriesCover p{margin:1.7em 0 2em;letter-spacing:.08em;color:#eee9df}
+@media(max-width:720px){#curtain .seriesCover h2{font-size:9vw}}
